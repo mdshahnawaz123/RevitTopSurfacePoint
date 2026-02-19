@@ -99,14 +99,10 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="App\App.cs" />
-    <Compile Include="Command\UserRecord.cs" />
     <Compile Include="Floor2Topography.cs" />
     <Compile Include="ImageUtils.cs" />
     <Compile Include="MeshBuilder.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Services\AuthService.cs" />
-    <Compile Include="Services\LocalAuthToken.cs" />
-    <Compile Include="Services\MachineHelper.cs" />
     <Compile Include="TopoDirectShape.cs" />
     <Compile Include="Topography.cs" />
   </ItemGroup>
@@ -118,6 +114,16 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="Resources\F2T1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Floor2TopoHelp.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Topo2CSV.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
   </ItemGroup>
