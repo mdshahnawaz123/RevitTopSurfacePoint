@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net48;net8.0-windows;net9.0-windows;net10.0-windows</TargetFrameworks>
+    <TargetFrameworks>net48;net8.0-windows</TargetFrameworks>
     <LangVersion>latest</LangVersion>
     <RootNamespace>RevitTopSurfacePoint</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -33,12 +33,6 @@
   <ItemGroup Condition="'$(TargetFramework)' == 'net8.0-windows'">
     <PackageReference Include="Revit_All_Main_Versions_API_x64" Version="2026.0.0" PrivateAssets="All" ExcludeAssets="runtime" />
   </ItemGroup>
-  <ItemGroup Condition="'$(TargetFramework)' == 'net9.0-windows'">
-    <PackageReference Include="Revit_All_Main_Versions_API_x64" Version="2026.0.0" PrivateAssets="All" ExcludeAssets="runtime" />
-  </ItemGroup>
-  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-windows'">
-    <PackageReference Include="Revit_All_Main_Versions_API_x64" Version="2027.0.0" PrivateAssets="All" ExcludeAssets="runtime" />
-  </ItemGroup>
 
   <ItemGroup>
     <EmbeddedResource Include="Resources\F2T.png" />
@@ -47,3 +41,4 @@
     <EmbeddedResource Include="Resources\Topo2CSV.png" />
   </ItemGroup>
 </Project>
+
